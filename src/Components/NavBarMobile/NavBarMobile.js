@@ -1,6 +1,8 @@
 import React from 'react';
-import Logo from '../../IMG/logo.webp'
 import './navBarMobile.css';
+
+// El logo está en public/ para poder usarlo también en el HTML precargado (public/index.html)
+const Logo = `${process.env.PUBLIC_URL}/img/logo.webp`;
 
 function NavBarMobile() {
   return (

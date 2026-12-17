@@ -1,7 +1,8 @@
 import React from 'react';
 import './solucion.css';
 
-import imgNueva from '../../IMG/nosotros.webp';
+// La imagen está en public/ para poder usarla también en el HTML precargado (public/index.html)
+const imgNueva = `${process.env.PUBLIC_URL}/img/nosotros.webp`;
 
 function Solucion() {
   return (

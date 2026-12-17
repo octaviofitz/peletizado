@@ -26,11 +26,19 @@
       Learn how to configure a non-root public URL by running `npm run build`.
     -->
 
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WFKT3VM5"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      // Google Tag Manager se carga después de que la página termina de cargar, para no frenar el primer render
+      window.addEventListener('load', function () {
+        setTimeout(function () {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-WFKT3VM5';
+          document.head.appendChild(s);
+        }, 1500);
+      });
     </script>
     
     <link rel="preload" href="%PUBLIC_URL%/fonts/NeueMontreal-Medium.woff2" as="font" type="font/woff2" crossorigin />
@@ -63,7 +71,7 @@
     <title>Aglupel Eco - Peletizado y Aglutinación</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!-- prerender:start --><div class="navMobile"><a href="#top" class="logoBox"><img alt="Logo Aglupel Eco" class="logo" width="383" height="100" src="%PUBLIC_URL%/img/logo.webp"></a><a href="#contacto" class="ctaMobile">CONTACTO</a></div><header class="navDesktop"><div class="navDesktop__inner"><a href="#top" class="navDesktop__brand"><img alt="Aglupel Eco" class="logo" width="383" height="100" src="%PUBLIC_URL%/img/logo.webp"></a><nav class="navDesktop__links" aria-label="Navegación principal"><a href="#nosotros" class="navDesktop__link">Nosotros</a><a href="#ventajas" class="navDesktop__link">Ventajas</a><a href="#identificacion" class="navDesktop__link">Identificación</a><a href="#contacto" class="navDesktop__cta">CONTACTO</a></nav></div></header><div class="body"><div><section class="header" id="top"><div class="header-contenido"><div class="header-texto"><p class="paratexto">Bentonita sódica natural</p><h1 class="titulo">AGLUPEL<span class="titulo-eco">ECO</span></h1><p class="segundoTitulo">Aglutinante para pellet natural y de alta cohesión</p><div class="contenedorBotones"><a href="#contacto" class="boton boton-primario">CONTACTAR</a></div></div><div class="header-grafico"><svg class="isotipo" viewBox="200 310 460 440" fill="currentColor" aria-hidden="true" focusable="false"><path d="M214 468 L322 345 Q331 334 342 333 L490 326 Q506 327 518 337 L645 449 L600 500 L449 369 Q420 352 392 371 L267 515 Z"></path><path d="M226 615 L269 568 L410 696 Q445 711 460 693 L584 561 L633 606 L527 720 Q519 730 512 731 L367 735 Q355 734 345 726 Z"></path></svg></div></div><ul class="header-datos"><li><span class="dato">30 kg/t</span><span class="etiqueta">Dosis recomendada</span></li><li><span class="dato">1.250 kg</span><span class="etiqueta">Big Bags</span></li><li><span class="dato">ISO 9001</span><span class="etiqueta">Calidad certificada</span></li></ul></section><section class="solucion" id="nosotros"><div><p class="paratexto">Nosotros</p><h3 class="titulo">La Solución para la Máxima Cohesión</h3><p class="texto"><strong>AGLUPEL ECO</strong> aprovecha las propiedades adhesivas de la bentonita sódica natural para dar forma, consistencia y resistencia a materiales peletizados.</p><p class="texto">Está diseñado para procesos de peletizado que buscan minimizar las pérdidas por desgaste, prevenir el desgranamiento y optimizar la dureza final del producto durante su manipulación, transporte y uso.</p><p class="texto destacado"><strong>Asegure la resistencia a la compresión y la durabilidad de sus pellets.</strong></p></div><div class="solucion__media"><img class="img" alt="Pellets aglutinados con Aglupel Eco" width="720" height="620" loading="lazy" decoding="async" src="%PUBLIC_URL%/img/nosotros.webp"></div></section></div></div><!-- prerender:end --></div>
     <!--
       This HTML file is a template.
       If you open it directly in the browser, you will see an empty page.
