@@ -28,7 +28,7 @@ function Trazabilidad() {
 
       <div className='trazabilidad__contenido'>
         <p className='paratexto'>Compromiso MPSA</p>
-        <h4 className='titulo'>Trazabilidad y Seguridad</h4>
+        <h2 className='titulo'>Trazabilidad y Seguridad</h2>
 
         <p className='texto intro'>
           Detrás de <strong>AGLUPEL ECO</strong> está la confianza de <strong>Minerales Patagónicos S.A. (MPSA)</strong>, con un sistema de gestión que garantiza la seguridad y la calidad desde el origen:
@@ -37,7 +37,7 @@ function Trazabilidad() {
         <ul className='listado'>
           {compromisos.map((item) => (
             <li className='item' key={item.titulo}>
-              <h5 className='subtitulo'>{item.titulo}</h5>
+              <h3 className='subtitulo'>{item.titulo}</h3>
               <p className='texto'>{item.texto}</p>
             </li>
           ))}

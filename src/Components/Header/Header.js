@@ -11,7 +11,7 @@ function Header() {
           <p className='paratexto'>Bentonita sódica natural</p>
 
           <h1 className='titulo'>
-            AGLUPEL
+            AGLUPEL{' '}
             <span className='titulo-eco'>ECO</span>
           </h1>
 

@@ -9,7 +9,7 @@ function Solucion() {
     <section className='solucion' id='nosotros'>
       <div>
         <p className='paratexto'>Nosotros</p>
-        <h3 className='titulo'>La Solución para la Máxima Cohesión</h3>
+        <h2 className='titulo'>La Solución para la Máxima Cohesión</h2>
         <p className='texto'>
         <strong>AGLUPEL ECO</strong> aprovecha las propiedades adhesivas de la bentonita sódica natural para dar forma, consistencia y resistencia a materiales peletizados.
         </p>

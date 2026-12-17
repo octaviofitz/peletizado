@@ -29,7 +29,7 @@ function Identificacion() {
         </div>
 
         <div className="identificacion__info">
-          <h4 className="tituloCuadro">Identificación del Producto</h4>
+          <h3 className="tituloCuadro">Identificación del Producto</h3>
 
           <dl className="listado">
             {producto.map((item) => (
@@ -42,9 +42,9 @@ function Identificacion() {
         </div>
 
         <div className="cardTabla">
-          <h4 className="tituloCuadro tituloTabla">
+          <h3 className="tituloCuadro tituloTabla">
             Especificación Físico-Química
-          </h4>
+          </h3>
 
           <table className="tabla">
             <thead>

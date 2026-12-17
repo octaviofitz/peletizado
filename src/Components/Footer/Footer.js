@@ -1,8 +1,9 @@
 import React from 'react';
 
-import isologo from '../../IMG/isologo.webp'
-
 import './footer.css';
+
+// Imagen en public/ para poder usarla también en el HTML precargado (public/index.html)
+const isologo = `${process.env.PUBLIC_URL}/img/isologo.webp`;
 
 function Footer() {
     return (

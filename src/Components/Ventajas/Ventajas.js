@@ -26,7 +26,7 @@ function Ventajas() {
       <div className='ventajas__contenido'>
 
         <p className='paratexto'>Mecanismo de acción</p>
-        <h4 className='titulo'>Ventajas Competitivas y Mecanismo de Acción</h4>
+        <h2 className='titulo'>Ventajas Competitivas y Mecanismo de Acción</h2>
 
         <p className='texto intro'>
           Su objetivo principal es la <strong>mejora mecánica</strong> del producto final a través de un proceso de aglutinación eficiente:
@@ -36,7 +36,7 @@ function Ventajas() {
           {ventajas.map((item, i) => (
             <li className='card' key={item.titulo}>
               <span className='numero'>{String(i + 1).padStart(2, '0')}</span>
-              <h5 className='subtitulo'>{item.titulo}</h5>
+              <h3 className='subtitulo'>{item.titulo}</h3>
               <p className='texto'>{item.texto}</p>
             </li>
           ))}

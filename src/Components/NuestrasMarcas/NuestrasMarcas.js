@@ -1,10 +1,11 @@
 import React from 'react';
 
-import logoVulgel from '../../IMG/marcas/vulgel.webp';
-import logoBentonita from '../../IMG/marcas/bentonita.webp';
-import logoRubicat from '../../IMG/marcas/rubicat.webp';
-
 import './nuestrasMarcas.css';
+
+// Logos en public/ para poder usarlos también en el HTML precargado (public/index.html)
+const logoVulgel = `${process.env.PUBLIC_URL}/img/marcas/vulgel.webp`;
+const logoBentonita = `${process.env.PUBLIC_URL}/img/marcas/bentonita.webp`;
+const logoRubicat = `${process.env.PUBLIC_URL}/img/marcas/rubicat.webp`;
 
 const marcas = [
     {
@@ -44,7 +45,7 @@ function NuestrasMarcas() {
         <section className='nuestrasMarcas' id='marcas'>
             <div className='nuestrasMarcas__contenido'>
                 <p className='paratexto'>Desde el yacimiento hasta tu negocio</p>
-                <h3 className='titulo'>Nuestras Marcas</h3>
+                <h2 className='titulo'>Nuestras Marcas</h2>
                 <p className='descripcion'>Productos a base de bentonita, elaborados por nosotros para cada industria.</p>
 
                 <div className='cards'>
@@ -61,7 +62,7 @@ function NuestrasMarcas() {
                             </div>
                             <div className='contenidoMarca'>
                                 <span className='rubro'>{marca.rubro}</span>
-                                <h4 className='tituloMarca'>{marca.titulo}</h4>
+                                <h3 className='tituloMarca'>{marca.titulo}</h3>
                                 <p className='dataMarca'>{marca.descripcion}</p>
                                 <span className='botonMarca'>
                                     Visitar sitio <span aria-hidden='true' className='flecha'>→</span>
