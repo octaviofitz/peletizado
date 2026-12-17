@@ -10,7 +10,7 @@ function Footer() {
 
             <div className='footer__inner'>
                 <a href='/#top' className='logo'>
-                    <img className='isologo' src={isologo} alt='Aglupel Eco'></img>
+                    <img className='isologo' src={isologo} alt='Aglupel Eco' width='127' height='120' loading='lazy' decoding='async' />
                     <span className='marca'>AGLUPEL<br />ECO</span>
                 </a>
 

@@ -11,17 +11,13 @@
     justify-content: space-between;
   }
 
-  /* el logo trae mucho aire transparente: se recorta con el contenedor */
   .navMobile .logoBox{
     display: block;
-    height: 50px;
-    overflow: hidden;
   }
 
   .navMobile .logo{
-    height: 112px;
+    height: 46px;
     width: auto;
-    margin-top: -32px;
     display: block;
   }
 

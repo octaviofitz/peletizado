@@ -14,6 +14,8 @@ const marcas = [
         titulo: 'Secuestrante de micotoxinas',
         descripcion: 'Aglutinante natural de alto rendimiento para bovinos y otras especies.',
         url: 'https://secuestrantemicotoxinas.com.ar/',
+        ancho: 575,
+        alto: 240,
     },
     {
         nombre: 'Bentonita',
@@ -22,6 +24,8 @@ const marcas = [
         titulo: 'Bentonita sódica natural',
         descripcion: 'Bentonita certificada de nuestro yacimiento para cada industria.',
         url: 'https://bentonita.com.ar/',
+        ancho: 200,
+        alto: 194,
     },
     {
         nombre: 'Rubicat',
@@ -30,6 +34,8 @@ const marcas = [
         titulo: 'Arena sanitaria',
         descripcion: 'Venta de arena sanitaria para gatos elaborada a base de bentonita.',
         url: 'https://rubicat.com.ar/',
+        ancho: 460,
+        alto: 138,
     },
 ];
 
@@ -51,7 +57,7 @@ function NuestrasMarcas() {
                             className='card'
                         >
                             <div className='logoContainer'>
-                                <img src={marca.logo} alt={marca.nombre} className={`logoMarca logo-${marca.nombre.toLowerCase()}`} loading='lazy' />
+                                <img src={marca.logo} alt={marca.nombre} className={`logoMarca logo-${marca.nombre.toLowerCase()}`} width={marca.ancho} height={marca.alto} loading='lazy' decoding='async' />
                             </div>
                             <div className='contenidoMarca'>
                                 <span className='rubro'>{marca.rubro}</span>

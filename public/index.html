@@ -33,7 +33,32 @@
       gtag('js', new Date());
     </script>
     
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="preload" href="%PUBLIC_URL%/fonts/NeueMontreal-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="%PUBLIC_URL%/fonts/NeueMontreal-Bold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="%PUBLIC_URL%/fonts/NewScienceMono-Bold.woff2" as="font" type="font/woff2" crossorigin />
+    <style>
+      @font-face {
+        font-family: 'MontrealMedium';
+        src: url('%PUBLIC_URL%/fonts/NeueMontreal-Medium.woff2') format('woff2');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'MontrealBold';
+        src: url('%PUBLIC_URL%/fonts/NeueMontreal-Bold.woff2') format('woff2');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'NewScienceMono';
+        src: url('%PUBLIC_URL%/fonts/NewScienceMono-Bold.woff2') format('woff2');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+      }
+    </style>
 
     <title>Aglupel Eco - Peletizado y Aglutinación</title>
   </head>

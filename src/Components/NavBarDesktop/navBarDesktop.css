@@ -22,17 +22,13 @@
     padding: 18px 6vw;
   }
 
-  /* el logo trae mucho aire transparente: se recorta con el contenedor */
   .navDesktop__brand {
     display: block;
-    height: 50px;
-    overflow: hidden;
   }
 
   .navDesktop .logo {
-    height: 110px;
+    height: 46px;
     width: auto;
-    margin-top: -32px;
     display: block;
   }
 

@@ -7,7 +7,7 @@ function NavBarMobile() {
     <div className="navMobile">
 
       <a href="#top" className="logoBox">
-        <img src={Logo} alt='Logo Aglupel Eco' className='logo'/>
+        <img src={Logo} alt='Logo Aglupel Eco' className='logo' width='383' height='100' />
       </a>
 
       <a href="#contacto" className="ctaMobile">CONTACTO</a>

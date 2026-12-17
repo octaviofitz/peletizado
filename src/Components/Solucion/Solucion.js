@@ -20,7 +20,7 @@ function Solucion() {
       </div>
 
       <div className="solucion__media">
-        <img className='img' src={imgNueva} alt="Pellets aglutinados con Aglupel Eco" />
+        <img className='img' src={imgNueva} alt="Pellets aglutinados con Aglupel Eco" width="720" height="620" loading="lazy" decoding="async" />
       </div>
     </section>
   );

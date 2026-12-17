@@ -8,7 +8,7 @@ function NavBarDesktop() {
       <div className="navDesktop__inner">
 
         <a href="#top" className="navDesktop__brand">
-          <img src={Logo} alt="Aglupel Eco" className="logo" />
+          <img src={Logo} alt="Aglupel Eco" className="logo" width="383" height="100" />
         </a>
 
         <nav
